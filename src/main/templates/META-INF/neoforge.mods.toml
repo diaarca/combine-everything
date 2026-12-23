@@ -37,8 +37,11 @@ authors="Diaarca"
 
 # The description text for the mod (multi line!) (#mandatory)
 description='''
-Allows enchanted books to be applied to any item, enables mutually exclusive enchantments, and removes the anvil's "Too Expensive!" limit.
+Apply enchanted books to any item, combine Infinity with Mending, and use the anvil above 39 levels for the full XP cost.
 '''
+
+[[mixins]]
+config="${mod_id}.mixins.json"
 
 # A dependency - use the . to indicate dependency for a specific modid. Dependencies are optional.
 [[dependencies.${mod_id}]] #optional
