@@ -1,0 +1,13 @@
+{
+  "itemGroup.combine_everything": "Example Mod Tab",
+  "block.combine_everything.example_block": "Example Block",
+  "item.combine_everything.example_item": "Example Item",
+
+  "combine_everything.configuration.title": "Combine Everything Configs",
+  "combine_everything.configuration.section.combine_everything.common.toml": "Combine Everything Configs",
+  "combine_everything.configuration.section.combine_everything.common.toml.title": "Combine Everything Configs",
+  "combine_everything.configuration.items": "Item List",
+  "combine_everything.configuration.logDirtBlock": "Log Dirt Block",
+  "combine_everything.configuration.magicNumberIntroduction": "Magic Number Text",
+  "combine_everything.configuration.magicNumber": "Magic Number"
+}
